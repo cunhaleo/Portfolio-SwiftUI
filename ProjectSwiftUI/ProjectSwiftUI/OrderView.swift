@@ -16,7 +16,8 @@ struct OrderView: View {
                 Section {
                     ForEach(order.items) { item in
                         HStack {
-                            Text(item.name)
+                            Text(item.name).bold()
+                            Spacer()
                             Text("$\(item.price)")
                         }
                     }
