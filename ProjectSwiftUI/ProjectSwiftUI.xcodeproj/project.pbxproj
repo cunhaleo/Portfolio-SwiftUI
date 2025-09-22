@@ -17,6 +17,7 @@
 		900FA8BB2E7B440300B5BD7B /* Helper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 900FA8BA2E7B440300B5BD7B /* Helper.swift */; };
 		900FA8BD2E7C1E3800B5BD7B /* ItemRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 900FA8BC2E7C1E3800B5BD7B /* ItemRow.swift */; };
 		900FA8BF2E7C2CD900B5BD7B /* Details.swift in Sources */ = {isa = PBXBuildFile; fileRef = 900FA8BE2E7C2CD900B5BD7B /* Details.swift */; };
+		90F145992E81E20D00CC171D /* OrderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90F145982E81E20D00CC171D /* OrderView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -32,6 +33,7 @@
 		900FA8BA2E7B440300B5BD7B /* Helper.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Helper.swift; sourceTree = "<group>"; };
 		900FA8BC2E7C1E3800B5BD7B /* ItemRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemRow.swift; sourceTree = "<group>"; };
 		900FA8BE2E7C2CD900B5BD7B /* Details.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Details.swift; sourceTree = "<group>"; };
+		90F145982E81E20D00CC171D /* OrderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrderView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -68,6 +70,7 @@
 				900FA8A72E7B21A700B5BD7B /* ContentView.swift */,
 				900FA8BC2E7C1E3800B5BD7B /* ItemRow.swift */,
 				900FA8BE2E7C2CD900B5BD7B /* Details.swift */,
+				90F145982E81E20D00CC171D /* OrderView.swift */,
 				900FA8C12E7C2D1E00B5BD7B /* Data */,
 				900FA8C02E7C2D0300B5BD7B /* Helpers */,
 				900FA8A92E7B21AC00B5BD7B /* Assets.xcassets */,
@@ -175,6 +178,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				900FA8B72E7B43F300B5BD7B /* Menu.swift in Sources */,
+				90F145992E81E20D00CC171D /* OrderView.swift in Sources */,
 				900FA8BF2E7C2CD900B5BD7B /* Details.swift in Sources */,
 				900FA8A82E7B21A700B5BD7B /* ContentView.swift in Sources */,
 				900FA8BB2E7B440300B5BD7B /* Helper.swift in Sources */,
