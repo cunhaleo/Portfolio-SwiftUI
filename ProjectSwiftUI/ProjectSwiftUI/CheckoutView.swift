@@ -10,12 +10,23 @@ import SwiftUI
 struct CheckoutView: View {
     @EnvironmentObject var order: Order
     
-    var paymentTypes: [String] = ["Cash", "Debit Card", "Credit Card"]
-    @State var paymentType = "Cash"
-    @State var useFidelityPoints: Bool = false
-    @State var fidelityID: String = ""
+    private var paymentTypes: [String] = ["Cash", "Debit Card", "Credit Card"]
+    @State private var paymentType = "Cash"
+    
+    @State private var useFidelityPoints: Bool = false
+    @State private var fidelityID: String = ""
+    
+    @State private var alertIsPresented: Bool = false
+    
     var tipAmount: [Int] = [10, 15, 20, 25, 0]
     @State var selectedTip: Int = 15
+    
+    var totalPrice: String {
+        let totalOrder = Double(order.total)
+        let tip = totalOrder * Double(selectedTip) / 100
+        return (totalOrder + tip).formatted(.currency(code: "USD"))
+    }
+    
     var body: some View {
         Form {
             Section("How do you want to pay?") {
@@ -30,9 +41,7 @@ struct CheckoutView: View {
                         .keyboardType(.numberPad)
                 }
             }
-            .navigationTitle("Checkout")
-            .navigationBarTitleDisplayMode(.inline)
-            
+
             Section("Add a tip?") {
                 Picker("Select the amount of Tip", selection: $selectedTip) {
                     ForEach(tipAmount, id: \.self) {
@@ -46,16 +55,24 @@ struct CheckoutView: View {
                 HStack {
                     Text("Your total is: ")
                     Spacer()
-                    Text("$\(order.total)")
+                    Text(totalPrice)
                 }
                 
                 Button("Confirm Order") {
-                    
+                    alertIsPresented.toggle()
                 }
             }
+            
+        }
+        .navigationTitle("Checkout")
+        .navigationBarTitleDisplayMode(.inline)
+        .alert("Thank You!", isPresented: $alertIsPresented) {
+            // code
+        } message: {
+            Text("Your total was \(totalPrice).")
         }
     }
-    
+
 }
 
 #Preview {
