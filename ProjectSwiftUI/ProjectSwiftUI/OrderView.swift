@@ -21,16 +21,26 @@ struct OrderView: View {
                             Text("$\(item.price)")
                         }
                     }
+                    .onDelete(perform: deleteItem)
                 }
-                .navigationTitle(Text("Order"))
                 
                 Section {
                     NavigationLink("Checkout") {
                         CheckoutView()
                     }
                 }
+                .disabled(order.items.isEmpty)
+            }
+            .navigationTitle("Order")
+            .navigationBarTitleDisplayMode( .large )
+            .toolbar{
+                EditButton()
             }
         }
+    }
+    
+    private func deleteItem(_ offsets: IndexSet) {
+        order.items.remove(atOffsets: offsets)
     }
 }
 
