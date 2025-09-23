@@ -26,7 +26,7 @@ struct OrderView: View {
                 
                 Section {
                     NavigationLink("Checkout") {
-                        Text("Checkout")
+                        CheckoutView()
                     }
                 }
             }
