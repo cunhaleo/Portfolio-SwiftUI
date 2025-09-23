@@ -17,6 +17,9 @@
 		900FA8BB2E7B440300B5BD7B /* Helper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 900FA8BA2E7B440300B5BD7B /* Helper.swift */; };
 		900FA8BD2E7C1E3800B5BD7B /* ItemRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 900FA8BC2E7C1E3800B5BD7B /* ItemRow.swift */; };
 		900FA8BF2E7C2CD900B5BD7B /* Details.swift in Sources */ = {isa = PBXBuildFile; fileRef = 900FA8BE2E7C2CD900B5BD7B /* Details.swift */; };
+		90F145992E81E20D00CC171D /* OrderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90F145982E81E20D00CC171D /* OrderView.swift */; };
+		90F1459B2E81E65A00CC171D /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90F1459A2E81E65A00CC171D /* MainView.swift */; };
+		90F1459D2E82DE9300CC171D /* CheckoutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90F1459C2E82DE9300CC171D /* CheckoutView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -32,6 +35,9 @@
 		900FA8BA2E7B440300B5BD7B /* Helper.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Helper.swift; sourceTree = "<group>"; };
 		900FA8BC2E7C1E3800B5BD7B /* ItemRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemRow.swift; sourceTree = "<group>"; };
 		900FA8BE2E7C2CD900B5BD7B /* Details.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Details.swift; sourceTree = "<group>"; };
+		90F145982E81E20D00CC171D /* OrderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrderView.swift; sourceTree = "<group>"; };
+		90F1459A2E81E65A00CC171D /* MainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainView.swift; sourceTree = "<group>"; };
+		90F1459C2E82DE9300CC171D /* CheckoutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CheckoutView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -65,9 +71,12 @@
 			isa = PBXGroup;
 			children = (
 				900FA8A52E7B21A700B5BD7B /* ProjectSwiftUIApp.swift */,
+				90F1459A2E81E65A00CC171D /* MainView.swift */,
 				900FA8A72E7B21A700B5BD7B /* ContentView.swift */,
 				900FA8BC2E7C1E3800B5BD7B /* ItemRow.swift */,
 				900FA8BE2E7C2CD900B5BD7B /* Details.swift */,
+				90F145982E81E20D00CC171D /* OrderView.swift */,
+				90F1459C2E82DE9300CC171D /* CheckoutView.swift */,
 				900FA8C12E7C2D1E00B5BD7B /* Data */,
 				900FA8C02E7C2D0300B5BD7B /* Helpers */,
 				900FA8A92E7B21AC00B5BD7B /* Assets.xcassets */,
@@ -175,6 +184,9 @@
 			buildActionMask = 2147483647;
 			files = (
 				900FA8B72E7B43F300B5BD7B /* Menu.swift in Sources */,
+				90F1459B2E81E65A00CC171D /* MainView.swift in Sources */,
+				90F1459D2E82DE9300CC171D /* CheckoutView.swift in Sources */,
+				90F145992E81E20D00CC171D /* OrderView.swift in Sources */,
 				900FA8BF2E7C2CD900B5BD7B /* Details.swift in Sources */,
 				900FA8A82E7B21A700B5BD7B /* ContentView.swift in Sources */,
 				900FA8BB2E7B440300B5BD7B /* Helper.swift in Sources */,
@@ -324,10 +336,10 @@
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
-				MACOSX_DEPLOYMENT_TARGET = 13.7;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.aprendendo.ProjectSwiftUI;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -362,10 +374,10 @@
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
-				MACOSX_DEPLOYMENT_TARGET = 13.7;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.aprendendo.ProjectSwiftUI;
 				PRODUCT_NAME = "$(TARGET_NAME)";
